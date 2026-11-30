@@ -3,7 +3,7 @@
   "id": "carpetaquariumaddons",
   "version": "1.4.6",
   "name": "Aquarium Carpet Addons",
-  "description": "Addon de Carpet para Minecraft 1.19.4",
+  "description": "Addon de Carpet para Minecraft 1.20.1",
   "authors": ["judamar"],
   "license": "CC0-1.0",
   "environment": "*",
@@ -17,7 +17,7 @@
   ],
 
   "depends": {
-    "minecraft": "1.19.4",
+    "minecraft": "1.20.1",
     "fabricloader": ">=0.14.21",
     "carpet": "*"
   }

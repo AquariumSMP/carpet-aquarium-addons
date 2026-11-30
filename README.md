@@ -2,11 +2,11 @@
 
 [![build](https://github.com/AquariumSMP/carpet-aquarium-addons/actions/workflows/build.yml/badge.svg)](https://github.com/AquariumSMP/carpet-aquarium-addons/actions/workflows/build.yml)
 
-Extensión de [Carpet](https://github.com/gnembon/fabric-carpet) para Minecraft 1.19.4, hecha para AquariumSMP.
+Extensión de [Carpet](https://github.com/gnembon/fabric-carpet) para Minecraft 1.20.1, hecha para AquariumSMP.
 
 ## Instalación
 
-Requiere Fabric Loader 0.14.21 o superior, Carpet para 1.19.4 y Java 17. No necesita Fabric API.
+Requiere Fabric Loader 0.14.21 o superior, Carpet `1.20-1.4.112+v230608` (compatible con 1.20.1) y Java 17. No necesita Fabric API.
 
 Copia el jar del mod y el de Carpet a la carpeta `mods/` del servidor y reinícialo. No uses el jar que termina en `-sources`.
 

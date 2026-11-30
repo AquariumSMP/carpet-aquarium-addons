@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Fabric mod (`carpetaquariumaddons`) that extends [Carpet](https://github.com/gnembon/fabric-carpet) for Minecraft 1.19.4. It started from the Carpet extension template; the `Example*` classes are the mod's real code. `README.md` (in Spanish) documents the rules for users. Java 17, Yarn mappings, Fabric Loom. Fabric API is not a dependency.
+Fabric mod (`carpetaquariumaddons`) that extends [Carpet](https://github.com/gnembon/fabric-carpet) for Minecraft 1.20.1. It started from the Carpet extension template; the `Example*` classes are the mod's real code. `README.md` (in Spanish) documents the rules for users. Java 17, Yarn mappings, Fabric Loom. Fabric API is not a dependency.
 
 ## Commands
 
