@@ -1,4 +1,4 @@
-package carpet_extension;
+package aquarium;
 
 import com.google.common.collect.ImmutableMap;
 import net.minecraft.block.enums.SculkSensorPhase;
@@ -29,13 +29,13 @@ class PacketErrorFilterTest
     @BeforeEach
     void enableRule()
     {
-        ExampleSimpleSettings.suppressSculkSensorPacketError = true;
+        AquariumSettings.suppressSculkSensorPacketError = true;
     }
 
     @AfterEach
     void disableRule()
     {
-        ExampleSimpleSettings.suppressSculkSensorPacketError = false;
+        AquariumSettings.suppressSculkSensorPacketError = false;
     }
 
     private static IllegalArgumentException missingProperty(Property<?> property)
@@ -61,7 +61,7 @@ class PacketErrorFilterTest
     @Test
     void showsErrorWhenRuleIsOff()
     {
-        ExampleSimpleSettings.suppressSculkSensorPacketError = false;
+        AquariumSettings.suppressSculkSensorPacketError = false;
         assertFalse(PacketErrorFilter.shouldHide(missingProperty(SCULK_SENSOR_PHASE)));
     }
 

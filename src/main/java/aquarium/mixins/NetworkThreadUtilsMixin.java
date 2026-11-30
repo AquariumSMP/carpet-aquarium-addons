@@ -1,6 +1,6 @@
-package carpet_extension.mixins;
+package aquarium.mixins;
 
-import carpet_extension.PacketErrorFilter;
+import aquarium.PacketErrorFilter;
 import net.minecraft.network.NetworkThreadUtils;
 import org.slf4j.Logger;
 import org.spongepowered.asm.mixin.Mixin;

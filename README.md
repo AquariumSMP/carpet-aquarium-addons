@@ -39,10 +39,6 @@ Para activarla y guardarla en el `carpet.conf` del mundo:
 /carpet setDefault suppressSculkSensorPacketError true
 ```
 
-### Reglas de ejemplo
-
-`uselessNumericalSetting` y `makarena` vienen del template y no tienen ningún efecto en el juego.
-
 ## Desarrollo
 
 Requiere JDK 17.
@@ -50,7 +46,7 @@ Requiere JDK 17.
 ```
 ./gradlew build   # compila, ejecuta los tests y genera el jar en build/libs/
 ./gradlew test    # solo ejecuta los tests
-./gradlew test --tests carpet_extension.PacketErrorFilterTest.hidesRealMinecraftError
+./gradlew test --tests aquarium.PacketErrorFilterTest.hidesRealMinecraftError
 ```
 
 GitHub Actions compila el mod y ejecuta los tests en cada push y pull request. Los jars quedan como artefacto de cada ejecución correcta.

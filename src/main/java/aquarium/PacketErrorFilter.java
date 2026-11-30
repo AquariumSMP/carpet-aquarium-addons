@@ -1,10 +1,10 @@
-package carpet_extension;
+package aquarium;
 
 public class PacketErrorFilter
 {
     public static boolean shouldHide(Object error)
     {
-        return ExampleSimpleSettings.suppressSculkSensorPacketError
+        return AquariumSettings.suppressSculkSensorPacketError
                 && error instanceof IllegalArgumentException e
                 && e.getMessage() != null
                 && e.getMessage().startsWith("Cannot get property ")
