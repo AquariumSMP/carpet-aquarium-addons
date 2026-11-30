@@ -1,36 +1,24 @@
 {
   "schemaVersion": 1,
-  "id": "carpet-extension",
+  "id": "carpetaquariumaddons",
   "version": "1.4.6",
-
-  "name": "Example Carpet Extension Mod",
-  "description": "This is an example description! Tell everyone what your mod is about!",
-  "authors": [
-    "Me!"
-  ],
-  "contact": {
-    "homepage": "https://web.me/",
-    "sources": "https://github.com/gnembon/fabric-carpet-extension-example-mod"
-  },
-
+  "name": "Aquarium Carpet Addons",
+  "description": "Addon de Carpet para Minecraft 1.19.4",
+  "authors": ["judamar"],
   "license": "CC0-1.0",
-  "icon": "assets/modid/icon.png",
-
   "environment": "*",
   "entrypoints": {
     "main": [
+      "carpet_extension.ExampleEntryPoint"
     ]
   },
   "mixins": [
-    "modid.mixins.json"
+    "carpetaquariumaddons.mixins.json"
   ],
 
   "depends": {
-    "minecraft": "1.16.x",
-    "fabricloader": ">=0.4.0",
+    "minecraft": "1.19.4",
+    "fabricloader": ">=0.14.21",
     "carpet": "*"
-  },
-  "suggests": {
-    "flamingo": "*"
   }
 }

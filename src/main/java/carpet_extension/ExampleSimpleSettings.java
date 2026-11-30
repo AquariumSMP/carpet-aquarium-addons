@@ -44,4 +44,7 @@ public class ExampleSimpleSettings
     @Rule(desc="makes mobs dance Makarena", category = {"fun", "examplemod"})
     public static boolean makarena = false;
 
+    @Rule(desc = "Hides the sculk_sensor_phase packet error from the console and log", category = {"AQUARIUM"})
+    public static boolean suppressSculkSensorPacketError = false;
+
 }
