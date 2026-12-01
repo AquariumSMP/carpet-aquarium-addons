@@ -58,6 +58,21 @@ class PacketErrorFilterTest
                         + "values=[inactive, active, cooldown]} as it does not exist in Block{minecraft:trapped_chest}")));
     }
 
+    // Same constructor call as Carpet TIS Addition's IllegalArgumentSuppression (yeetUpdateSuppressionCrash)
+    @Test
+    void hidesErrorWrappedByTisAddition()
+    {
+        assertTrue(PacketErrorFilter.shouldHide(
+                new IllegalArgumentException(missingProperty(SCULK_SENSOR_PHASE))));
+    }
+
+    @Test
+    void showsOtherWrappedErrors()
+    {
+        assertFalse(PacketErrorFilter.shouldHide(
+                new IllegalArgumentException(missingProperty(IntProperty.of("power", 0, 15)))));
+    }
+
     @Test
     void showsErrorWhenRuleIsOff()
     {

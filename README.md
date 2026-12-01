@@ -21,7 +21,7 @@ Failed to handle packet ..., suppressing error
 java.lang.IllegalArgumentException: Cannot get property ...{name=sculk_sensor_phase, ...} as it does not exist in Block{...}
 ```
 
-Se aplica a cualquier bloque que aparezca en el mensaje. Los demás errores se siguen mostrando. **Solo oculta el mensaje:** no corrige la causa y el paquete sigue fallando.
+Se aplica a cualquier bloque que aparezca en el mensaje. También lo oculta si otro mod lo envuelve en otro error, como hace Carpet TIS Addition con `yeetUpdateSuppressionCrash`. No oculta los avisos propios de TIS. Los demás errores se siguen mostrando. **Solo oculta el mensaje:** no corrige la causa y el paquete sigue fallando.
 
 - Tipo: `boolean`
 - Valor por defecto: `false`

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "carpetaquariumaddons",
-  "version": "1.4.6",
+  "version": "${version}",
   "name": "Aquarium Carpet Addons",
   "description": "Addon de Carpet para Minecraft 1.20.1",
   "authors": ["judamar"],
