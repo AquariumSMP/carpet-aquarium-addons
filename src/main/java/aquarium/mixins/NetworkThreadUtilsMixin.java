@@ -17,7 +17,7 @@ public class NetworkThreadUtilsMixin
     )
     private static void skipSculkSensorPhaseError(Logger logger, String format, Object packet, Object error)
     {
-        if (PacketErrorFilter.shouldHide(error))
+        if (error instanceof Throwable throwable && PacketErrorFilter.shouldHide(throwable))
         {
             return;
         }

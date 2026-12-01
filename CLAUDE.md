@@ -19,10 +19,10 @@ Startup: `fabric.mod.json` → `AquariumMod.onInitialize()` → `AquariumAddons.
 
 Rules are static `@Rule` fields in `AquariumSettings`. `onGameStarted()` registers them with Carpet's own manager, so they appear under `/carpet` and are saved in `carpet.conf`. The mod has no settings manager of its own.
 
-`NetworkThreadUtilsMixin` (configured in `carpetaquariumaddons.mixins.json`) redirects the error log call for failed packets. With `suppressSculkSensorPacketError` on (default `false`), it uses `PacketErrorFilter` to skip only the `sculk_sensor_phase` "Cannot get property" error. It only hides the log entry; the packet still fails. Its target, `method_11072`, is a lambda with no Yarn name, so recheck it when changing Minecraft version.
+`NetworkThreadUtilsMixin` (configured in `carpetaquariumaddons.mixins.json`) redirects the error log call for failed packets. With `suppressSculkSensorPacketError` on (default `false`), it uses `PacketErrorFilter` to skip only the `sculk_sensor_phase` "Cannot get property" error. The filter checks the whole cause chain because other mods can wrap the error (Carpet TIS Addition does with `yeetUpdateSuppressionCrash` on). It only hides the log entry; the packet still fails. Its target, `method_11072`, is a lambda with no Yarn name, so recheck it when changing Minecraft version.
 
 ## Gotchas
 
 - The code uses Carpet's `carpet.settings.*` API (`Rule`), which is deprecated for removal. Check it first when upgrading Carpet or Minecraft.
 - Minecraft, Yarn, loader, Carpet and mod versions are set in `gradle.properties`. When changing Minecraft version, also update `depends` in `fabric.mod.json`, which is hardcoded.
-- `fabric.mod.json` hardcodes `"version": "1.4.6"`, so `mod_version` (1.4.100) changes the jar's name but not the version the game reports. `processResources` would fill it in if the value were `"${version}"`.
+- `processResources` fills in `${version}` in `fabric.mod.json` from `mod_version`.
